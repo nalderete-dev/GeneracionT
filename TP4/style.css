@@ -1,0 +1,80 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffaf0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #ffe0e9;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #d63384;
+}
+
+.presentacion {
+  padding: 20px;
+  background-color: #fff0f5;
+}
+
+.presentacion p {
+  font-size: 1.2em;
+}
+
+.gatito {
+  width: 300px;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 15px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.curiosidades {
+  background-color: #f0fff0;
+  padding: 20px;
+}
+
+.curiosidades ul {
+  list-style-type: "🐾 ";
+  padding-left: 20px;
+}
+
+.galeria {
+  padding: 20px;
+  background-color: #e0f7fa;
+}
+
+.fotos {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fotos img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.fotos img:hover {
+  transform: scale(1.1);
+  border-color: #d63384;
+}
+
+footer {
+  background-color: #ffe0e9;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+}

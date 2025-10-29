@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+section {
+  margin-bottom: 50px;
+}
+
+div {
+  padding: 10px;
+  border: 1px solid #000;
+  background: #e0e0e0;
+  margin: 5px;
+}
+
+/* Ejercicio 1: Flex Básico */
+.flex-basico {
+  display: flex; 
+  justify-content: space-around; 
+}
+
+/* Ejercicio 2: Dirección y Envoltura */
+.flex-direccion {
+  display: flex;
+  flex-direction: column-reverse; 
+  flex-wrap: wrap; 
+  max-width: 300px;
+}
+
+/* Ejercicio 3: Alineación y Justificación */
+.flex-alineacion {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  height: 150px;
+  background-color: #f0f0f0;
+}
+
+/* Ejercicio 4: Orden y Flex Individual */
+.flex-orden {
+  display: flex;
+  height: 150px;
+}
+
+.flex-orden .item1 {
+  order: 3; 
+  flex: 2 1 100px; 
+  background-color: #ff9999;
+}
+
+.flex-orden .item2 {
+  order: 1;
+  flex: 1 1 100px;
+  align-self: flex-start; 
+  background-color: #99ff99;
+}
+
+.flex-orden .item3 {
+  order: 2;
+  flex: 1 1 100px;
+  background-color: #9999ff;
+}
+
+/* Ejercicio 5: Layout Completo */
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  border: 2px solid #333;
+}
+
+.layout header,
+.layout footer {
+  background-color: #444;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.layout main {
+  display: flex;
+  flex: 1;
+}
+
+.layout main aside {
+  flex: 1;
+  background-color: #ddd;
+  padding: 10px;
+}
+
+.layout main section {
+  flex: 3;
+  background-color: #bbb;
+  padding: 10px;
+}

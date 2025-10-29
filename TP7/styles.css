@@ -1,0 +1,66 @@
+
+div {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #333;
+    background-color: lightgray;
+}
+
+h1{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* EJERCICIO 1 */
+.grid-basic {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: 50px 50px;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+/* EJERCICIO 2 */
+.grid-areas {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar content"
+        "footer footer";
+    grid-template-columns: 1fr 2fr;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+
+.header { grid-area: header; background: lightcoral; }
+.sidebar { grid-area: sidebar; background: lightblue; }
+.content { grid-area: content; background: lightgreen; }
+.footer { grid-area: footer; background: lightgoldenrodyellow; }
+
+/* EJERCICIO 3 */
+.grid-gap-align {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 30px;
+    height: 120px;
+}
+
+.especial {
+    justify-self: end;
+    align-self: start;
+    background-color: plum;
+}
+
+/* EJERCICIO 4 */
+.grid-span {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+}
+
+.span {
+    grid-column: span 2;
+    background-color: orange;
+}

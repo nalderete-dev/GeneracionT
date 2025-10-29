@@ -1,0 +1,132 @@
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h1{
+    text-align: center;
+
+}
+
+/*Ejercicio 1: Caja Decorativa Animada*/
+.caja-animada {
+  position: relative;
+  width: 200px;
+  height: 100px;
+  background-color: #cce5ff;
+  text-align: center;
+  line-height: 100px;
+  font-weight: bold;
+}
+
+.caja-animada::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  border: 3px solid #66b3ff;
+  animation: bordeAnimado 3s infinite alternate;
+}
+
+@keyframes bordeAnimado {
+  20% {
+    transform: scale(1);
+    border-color: #66b3ff;
+  }
+  100% {
+    transform: scale(1.1);
+    border-color: #003366;
+  }
+}
+
+/*Ejercicio 2: Botón con Efecto de Brillo*/
+.boton-brillante {
+  position: relative;
+  padding: 15px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  overflow: hidden;
+}
+
+.boton-brillante::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.4);
+  transform: skewX(-20deg);
+}
+
+.boton-brillante:hover::after {
+  animation: brillo 0.8s forwards;
+}
+
+@keyframes brillo {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+/*Ejercicio 3: Mensaje Emergente Animado*/
+.mensaje-notificacion {
+  position: relative;
+  padding: 20px;
+  background-color: #fef3c7;
+  border-left: 5px solid #fbbf24;
+}
+
+.mensaje-notificacion::after {
+  content: "🔔 Notificacion nueva";
+  position: absolute;
+  top: -20px;
+  right: 10px;
+  opacity: 2;
+  animation: aparecer 2s infinite;
+  color: #d97706;
+  font-size: 14px;
+}
+
+@keyframes aparecer {
+  0% { opacity: 0; transform: translateY(-10px); }
+  50% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+/*Ejercicio 4: Tarjeta Informativa Interactiva*/
+.tarjeta-info {
+  position: relative;
+  width: 300px;
+  border: 2px solid #0ea5e9;
+  padding: 20px;
+  background-color: #e0f7fa;
+}
+
+.tarjeta-info::before {
+  content: "INFO";
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  background-color: #0284c7;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  transform-origin: center;
+  animation: rotar 2s linear infinite;
+  border-radius: 4px;
+}
+
+@keyframes rotar {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
